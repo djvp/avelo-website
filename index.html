@@ -22,7 +22,7 @@ a{color:#F2A488}a:hover{color:#F6BCA6}
 .o i{position:absolute;inset:28%;border-radius:50%;background:#F2A488}
 @keyframes word{from{opacity:0;transform:translateY(40%);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
 @keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
-@keyframes rot{0%,30%{opacity:1;transform:none}33.3%{opacity:0;transform:translateY(-25%)}96%{opacity:0;transform:translateY(25%)}100%{opacity:1;transform:none}}
+@keyframes rot{0%,45%{opacity:1;transform:none}50%{opacity:0;transform:translateY(-25%)}95%{opacity:0;transform:translateY(25%)}100%{opacity:1;transform:none}}
 @keyframes orb{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(40px,-30px) scale(1.15)}66%{transform:translate(-30px,20px) scale(.9)}}
 @keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(168,200,180,.7)}100%{box-shadow:0 0 0 10px rgba(168,200,180,0)}}
@@ -35,8 +35,8 @@ a{color:#F2A488}a:hover{color:#F6BCA6}
 .card:hover .zi,.zi:hover{transform:scale(1.06)}
 .wd{display:inline-block;animation:word .9s cubic-bezier(.2,.7,.2,1) both}
 .up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
-.rot{display:inline-grid}.rot>span{grid-area:1/1;opacity:0;animation:rot 9s infinite}.rot>span:first-child{opacity:1}
-.rot>span:nth-child(2){animation-delay:-6s}.rot>span:nth-child(3){animation-delay:-3s}
+.rot{display:inline-grid}.rot>span{grid-area:1/1;opacity:0;animation:rot 7s infinite}.rot>span:first-child{opacity:1}
+.rot>span:nth-child(2){animation-delay:-3.5s}
 .orb{position:absolute;border-radius:50%;filter:blur(40px);animation:orb 14s ease-in-out infinite}
 .drift{animation:drift 7s ease-in-out infinite}
 .live{width:8px;height:8px;border-radius:50%;background:#A8C8B4;animation:pulse 1.8s infinite}
@@ -81,7 +81,7 @@ a{color:#F2A488}a:hover{color:#F6BCA6}
 <div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
 <span class="up" style="align-self: flex-start; display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(244,238,227,0.16); font-size: 13px; color: #BFC8D6"><span class="live"></span>NDIS provider · Adelaide, South Australia · Limited places</span>
 <h1 class="serif h1" style="margin: 0; font-size: 112px; line-height: 0.95; letter-spacing: -3px; color: #F4EEE3">
-<span class="wd it" style="animation-delay: .05s">Care</span> <span class="wd it" style="animation-delay: .15s">that</span> <span class="wd it" style="animation-delay: .25s">feels</span><br><span class="wd it" style="animation-delay: .35s">like</span> <span class="rot it" style="color: #F2A488"><span>home.</span><span>family.</span><span>you.</span></span>
+<span class="wd it" style="animation-delay: .05s">Care</span> <span class="wd it" style="animation-delay: .15s">that</span> <span class="wd it" style="animation-delay: .25s">feels</span><br><span class="wd it" style="animation-delay: .35s">like</span> <span class="rot it" style="color: #F2A488"><span>home.</span><span>you.</span></span>
 </h1>
 <p class="up" style="margin: 0; font-size: 17px; line-height: 1.65; color: #BFC8D6; max-width: 470px; animation-delay: .5s">Person-centred NDIS support at home and in the community. We work with a limited number of participants, so every person receives the time, consistency and attention they deserve.</p>
 <div class="up" style="display: flex; flex-wrap: wrap; gap: 12px; animation-delay: .6s">

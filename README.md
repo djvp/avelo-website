@@ -21,7 +21,6 @@ then visit http://localhost:8000.
 
 ## Before going live
 
-- [ ] Replace `[Your area]` in `index.html` (3 places) with the town or region
 - [ ] Confirm `info@avelo.com.au` exists and is monitored
 - [ ] Only keep the "Screened" wording once every worker's NDIS Worker Check is done
 - [ ] Keep "NDIS provider" (not "registered") until NDIS Commission registration is approved
